@@ -6,7 +6,7 @@
     "fim": "30/11/2026"
   },
   "dados_ate": "27/11/2026",
-  "gerado_em": "2026-11-30T08:45:36",
+  "gerado_em": "2026-11-30T11:45:49",
   "publico": {
     "piso": 50000.0,
     "top_empenhos": 100,
@@ -125,5 +125,5 @@
   },
   "reconciliado": true,
   "sem_cpf": true,
-  "versao": "20261130084537"
+  "versao": "20261130114550"
 }
