@@ -3,27 +3,27 @@
   "periodo": {
     "ano": 2026,
     "inicio": "01/01/2026",
-    "fim": "27/11/2026"
+    "fim": "30/11/2026"
   },
-  "dados_ate": "26/11/2026",
-  "gerado_em": "2026-11-27T09:21:45",
+  "dados_ate": "27/11/2026",
+  "gerado_em": "2026-11-30T08:45:36",
   "publico": {
     "piso": 50000.0,
     "top_empenhos": 100,
-    "credores_total": 6316,
-    "empenhos_total": 28987
+    "credores_total": 6325,
+    "empenhos_total": 29081
   },
   "consolidado": {
     "kpis": {
-      "empenhado": 2299695775.27,
-      "liquidado": 2094403875.27,
-      "pago": 2022797436.33,
-      "a_pagar": 71606438.94,
-      "em_aberto": 71606438.94,
-      "nao_liquidado": 205291900.0,
-      "receita": 2136805626.72,
-      "pago_caixa": 2079493650.26,
-      "caixa": 115476709.97,
+      "empenhado": 2303717328.66,
+      "liquidado": 2100197893.96,
+      "pago": 2026439983.22,
+      "a_pagar": 73757910.74,
+      "em_aberto": 73757910.74,
+      "nao_liquidado": 203519434.7,
+      "receita": 2142869241.79,
+      "pago_caixa": 2083136197.15,
+      "caixa": 117897778.15,
       "pct_exec_empenho": 88.0
     },
     "mensal": [
@@ -37,7 +37,7 @@
       },
       {
         "mes": "2026-02",
-        "empenhado": 250343284.13,
+        "empenhado": 250170840.78,
         "liquidado": 223632713.95,
         "pago": 212548108.09,
         "receita": 196991608.85,
@@ -109,21 +109,21 @@
       },
       {
         "mes": "2026-11",
-        "empenhado": 12777658.93,
-        "liquidado": 54933425.03,
-        "pago": 53722405.67,
-        "receita": 166242839.63,
-        "caixa": 114448057.25
+        "empenhado": 16971655.67,
+        "liquidado": 60727443.72,
+        "pago": 57364952.56,
+        "receita": 172306454.7,
+        "caixa": 116869125.43
       }
     ]
   },
   "anulacoes": {
-    "fotos": 20,
+    "fotos": 21,
     "primeira_foto": "2026-10-27",
-    "ultima_foto": "2026-11-27",
-    "eventos": 219
+    "ultima_foto": "2026-11-30",
+    "eventos": 224
   },
   "reconciliado": true,
   "sem_cpf": true,
-  "versao": "20261127092146"
+  "versao": "20261130084537"
 }
