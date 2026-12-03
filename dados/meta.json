@@ -3,33 +3,33 @@
   "periodo": {
     "ano": 2026,
     "inicio": "01/01/2026",
-    "fim": "02/12/2026"
+    "fim": "03/12/2026"
   },
-  "dados_ate": "01/12/2026",
-  "gerado_em": "2026-12-02T09:01:31",
+  "dados_ate": "02/12/2026",
+  "gerado_em": "2026-12-03T09:01:21",
   "publico": {
     "piso": 50000.0,
     "top_empenhos": 100,
-    "credores_total": 6366,
-    "empenhos_total": 29565
+    "credores_total": 6380,
+    "empenhos_total": 29772
   },
   "consolidado": {
     "kpis": {
-      "empenhado": 2318456890.99,
-      "liquidado": 2120726398.25,
-      "pago": 2038192966.23,
-      "a_pagar": 82533432.02,
-      "em_aberto": 82533432.02,
-      "nao_liquidado": 197730492.74,
-      "receita": 2168713709.61,
-      "pago_caixa": 2094889180.16,
-      "caixa": 135890727.99,
-      "pct_exec_empenho": 87.9
+      "empenhado": 2328582389.56,
+      "liquidado": 2150485046.27,
+      "pago": 2041830858.22,
+      "a_pagar": 108654188.05,
+      "em_aberto": 108654188.05,
+      "nao_liquidado": 178097343.29,
+      "receita": 2171998769.32,
+      "pago_caixa": 2098527072.15,
+      "caixa": 136240012.57,
+      "pct_exec_empenho": 87.7
     },
     "mensal": [
       {
         "mes": "2026-01",
-        "empenhado": 474090503.88,
+        "empenhado": 473901110.96,
         "liquidado": 143243413.38,
         "pago": 164162768.85,
         "receita": 227376862.78,
@@ -37,7 +37,7 @@
       },
       {
         "mes": "2026-02",
-        "empenhado": 249746052.33,
+        "empenhado": 249727949.17,
         "liquidado": 223632713.95,
         "pago": 212548108.09,
         "receita": 196991608.85,
@@ -45,7 +45,7 @@
       },
       {
         "mes": "2026-03",
-        "empenhado": 262737406.46,
+        "empenhado": 262736290.58,
         "liquidado": 215379784.53,
         "pago": 195726377.41,
         "receita": 189767264.18,
@@ -93,7 +93,7 @@
       },
       {
         "mes": "2026-09",
-        "empenhado": 166017019.94,
+        "empenhado": 165949671.6,
         "liquidado": 210414496.85,
         "pago": 217083787.97,
         "receita": 229905675.76,
@@ -101,7 +101,7 @@
       },
       {
         "mes": "2026-10",
-        "empenhado": 169717954.03,
+        "empenhado": 169716254.03,
         "liquidado": 208717921.92,
         "pago": 221447113.63,
         "receita": 192338139.0,
@@ -109,29 +109,29 @@
       },
       {
         "mes": "2026-11",
-        "empenhado": 33366081.16,
-        "liquidado": 77133277.31,
-        "pago": 69116525.07,
-        "receita": 198150922.52,
-        "caixa": 134863485.77
+        "empenhado": 43572766.9,
+        "liquidado": 102556214.0,
+        "pago": 70770743.2,
+        "receita": 198577329.5,
+        "caixa": 134236877.06
       },
       {
         "mes": "2026-12",
-        "empenhado": 417741.29,
-        "liquidado": 4122670.7,
-        "pago": 1410.5,
-        "receita": 0.0,
-        "caixa": -1410.5
+        "empenhado": 614214.42,
+        "liquidado": 8458382.03,
+        "pago": 1985084.36,
+        "receita": 2858652.73,
+        "caixa": 974482.79
       }
     ]
   },
   "anulacoes": {
-    "fotos": 23,
+    "fotos": 24,
     "primeira_foto": "2026-10-27",
-    "ultima_foto": "2026-12-02",
-    "eventos": 258
+    "ultima_foto": "2026-12-03",
+    "eventos": 272
   },
   "reconciliado": true,
   "sem_cpf": true,
-  "versao": "20261202090132"
+  "versao": "20261203090122"
 }
