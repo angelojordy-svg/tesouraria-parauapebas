@@ -3,10 +3,10 @@
   "periodo": {
     "ano": 2026,
     "inicio": "01/01/2026",
-    "fim": "10/12/2026"
+    "fim": "11/12/2026"
   },
-  "dados_ate": "09/12/2026",
-  "gerado_em": "2026-12-10T09:00:51",
+  "dados_ate": "10/12/2026",
+  "gerado_em": "2026-12-11T09:22:15",
   "publico": {
     "piso": 50000.0,
     "top_empenhos": 100,
@@ -21,9 +21,9 @@
       "a_pagar": 0.0,
       "em_aberto": 0.0,
       "nao_liquidado": 0.0,
-      "receita": 2181959438.22,
+      "receita": 2196452538.27,
       "pago_caixa": 0.0,
-      "caixa": 2181959438.22,
+      "caixa": 2196452538.27,
       "pct_exec_empenho": 0.0
     },
     "mensal": [
@@ -112,26 +112,26 @@
         "empenhado": 0.0,
         "liquidado": 0.0,
         "pago": 0.0,
-        "receita": 204619110.58,
-        "caixa": 204619110.58
+        "receita": 204619363.28,
+        "caixa": 204619363.28
       },
       {
         "mes": "2026-12",
         "empenhado": 0.0,
         "liquidado": 0.0,
         "pago": 0.0,
-        "receita": 6777540.55,
-        "caixa": 6777540.55
+        "receita": 21270387.9,
+        "caixa": 21270387.9
       }
     ]
   },
   "anulacoes": {
-    "fotos": 29,
+    "fotos": 30,
     "primeira_foto": "2026-10-27",
-    "ultima_foto": "2026-12-10",
+    "ultima_foto": "2026-12-11",
     "eventos": 272
   },
   "reconciliado": true,
   "sem_cpf": true,
-  "versao": "20261210090052"
+  "versao": "20261211092215"
 }
